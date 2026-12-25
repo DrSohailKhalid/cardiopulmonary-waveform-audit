@@ -1,0 +1,7 @@
+# Environment of the two network scripts, s06_cnn.py and s11_corpus2_cnn.py (Python 3.14.11, CPU)
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+pandas==3.1.2
+joblib==1.6.0
+torch==2.15.0

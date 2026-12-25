@@ -1,0 +1,5 @@
+rule,samples,differing,files,largest
+"truncation, single precision",2160000,0,0,0
+"truncation, double precision",2160000,25,9,1
+"rounding to nearest, double precision",2160000,1058347,36,1
+"rounding down, double precision",2160000,1074076,36,1

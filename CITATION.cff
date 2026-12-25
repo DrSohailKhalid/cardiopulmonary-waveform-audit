@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If these components, partitions, or scripts are used, please cite this repository and the article of the same title."
+title: "Dependency-aware evaluation of mixed cardiopulmonary sound classification under source-waveform reuse: code and results"
+type: software
+authors:
+  - family-names: Naveed
+    given-names: Nabira
+    affiliation: "Department of Robotics and AI, Shaheed Zulfikar Ali Bhutto Institute of Science and Technology, Islamabad, Pakistan"
+  - family-names: Khalid
+    given-names: Sohail
+    affiliation: "Department of Artificial Intelligence, University of Management and Technology, Lahore, Pakistan"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+keywords:
+  - heart sounds
+  - lung sounds
+  - phonocardiogram
+  - data leakage
+  - grouped cross-validation
+  - waveform audit
